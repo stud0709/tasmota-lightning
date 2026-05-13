@@ -62,7 +62,7 @@ Restart 1
 Once Tasmota restarts, check the **Console**. You should see the script activate and subscribe to your local region's geohash grids:
 
 ```text
-Thunderstorm Monitor Started. Lat: 49.91610 Lon: 7.06940 Radius: 10.0 km
+Thunderstorm Monitor Started. Lat: 48.85831 Lon: 2.29442 Radius: 10.0 km
 Subscribing to narrow regions: ['blitzortung/1.1/u/0/v/#', 'blitzortung/1.1/u/0/u/#']
 ```
 
