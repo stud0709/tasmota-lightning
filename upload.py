@@ -1,7 +1,7 @@
 import requests
 import os
 
-ip = '192.168.178.101'
+ip = '192.168.178.98'
 filename = 'thunderstorm.be'
 size = os.path.getsize(filename)
 url = f'http://{ip}/ufsu?fsz={size}'

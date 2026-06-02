@@ -151,16 +151,16 @@ class ThunderstormMonitor
             var time_idx = string.find(payload_str, '"time":')
             if time_idx != -1
                 var start_idx = time_idx
-                if start_idx > 0 && payload_str[start_idx - 1] == 44 # ','
+                if start_idx > 0 && payload_str[start_idx - 1] == "," # ','
                     start_idx -= 1
                 end
                 
                 var end_idx = time_idx
-                while end_idx < size(payload_str) && payload_str[end_idx] != 44 && payload_str[end_idx] != 125 # ',' or '}'
+                while end_idx < size(payload_str) && payload_str[end_idx] != "," && payload_str[end_idx] != "}" # ',' or '}'
                     end_idx += 1
                 end
                 
-                if start_idx == time_idx && end_idx < size(payload_str) && payload_str[end_idx] == 44
+                if start_idx == time_idx && end_idx < size(payload_str) && payload_str[end_idx] == ","
                     end_idx += 1
                 end
                 
