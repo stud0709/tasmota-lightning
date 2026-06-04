@@ -55,11 +55,8 @@ class ThunderstormMonitor
             end
         end
         
-        # Subscribe immediately if already connected
+        # Subscribe immediately (Tasmota automatically queues and manages subscriptions on reconnect)
         sub_func()
-        
-        # Also subscribe on reconnects
-        tasmota.add_rule("mqtt#connected", sub_func)
         
         # Hook into Power changes to detect manual override
         tasmota.add_rule("Power1#state", def (value) self.on_power_change(value) end)
